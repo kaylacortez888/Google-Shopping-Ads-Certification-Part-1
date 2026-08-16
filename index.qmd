@@ -1,0 +1,38 @@
+---
+title: "Google Shopping Ads Certification Part 1"
+author: "Kayla Cortez"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: false
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+# Screenshot or proof showing completion of all three assigned Skillshop modules
+
+1. Grow Your Retail Business with Google
+2. Know How Shopping Ads Work
+3. Identify Key Shopping Ad Requirements
+
+![](GSA1Proof.png)
+
+# 400–600 word CPP Farm Store application reflection
+Address the following questions:
+
+1. How could Google Shopping Ads or product listings help CPP Farm Store reach customers?
+2. Which CPP Farm Store customer segment would benefit most from improved online product discovery?
+3. What product information or ecommerce requirements would CPP Farm Store need to prepare?
+4. What risks or challenges might CPP Farm Store face before using Shopping Ads?
+5. How can your group apply what you learned to the Shopify Mini-Store, Product Feed, or Retail Media Setup deliverables?
+
+When it comes to CPP Farm Store Google can help people discover them when they don't know what the store offers through shopping ads. Shopping ads have three main components to showcase what they are searching and researching for. Ads have image, product title, and its price, this is important because in the research phase they are looking for products and having shopping ads showcase what they sale can help lead them to CPP Farm Store during their general search. During this search shoppers are discovering and comparing products to make their final purchase. The biggest need for the target customers is that they need a gift and is doing a google search, therefore, it is important that the image, title, and price should have useful information. Title will include customizable gift baskets with imagery of the gift baskets that were made and starting price.
+
+When preparing product information for CPP Farm Store for ecommerce it would need the product title, image, price, description, product landing page, and pickup information. Some other things to consider is available way to contact the store, a clear return policy, product availability, and providing accurate pricing information. Some of the risks that CPP Farm Store may face before Shopping Ads is if the inventory can be shown as available and pricing accuracy. What could be considered is a flat rate for different tiers such as small, medium, or a large gift basket. Having pricing transparency will encourage to making the final purchase. There is also chance that the item may receive item disapprove if the website is not ready with contact information, policies, product page, security, and checkout. This is due to Google's requirements and if it is left unresolved it can lead to the Merchant Center account suspension. Which is why it is important to ensure that everything on the website is up to date before connecting to Google Merchant Center.
+
+As for the Shopify mini-store deliverables it will contain contact information, clear pricing, strong mock up images, and a clear customer journey. Which is why the product feed for the form may include tiers it would have a clear title, description, image, availability, tier, and price. This can help reduce chances of item disapproval by having the store easy to contact, how the pick up process works, and if they are unsatisfied with the product there is a policy for returns/ exchanges.
